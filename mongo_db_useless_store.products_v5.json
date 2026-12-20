@@ -1,0 +1,252 @@
+[{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d1"
+  },
+  "name": "Χαλασμένο USB stick",
+  "image": "https://cdn.pixabay.com/photo/2013/07/12/13/21/usb-pen-146884_1280.png",
+  "description": "Χαλασμένο USB stick που δεν κάνει τίποτα",
+  "likes": 8,
+  "price": 10,
+  "description_en": "A broken USB stick which does nothing",
+  "name_en": "Broken USB stick"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d2"
+  },
+  "name": "Παλιό καλώδιο",
+  "image": "https://cdn.pixabay.com/photo/2017/08/25/22/03/cable-thieves-2681582_1280.jpg",
+  "description": "Παλιό καλώδιο για άγνωστη χρήση",
+  "likes": 9,
+  "price": 3,
+  "description_en": "An old cable for unknown use",
+  "name_en": "Old Cable"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d3"
+  },
+  "name": "Τελειωμένη μπαταρία",
+  "image": "https://cdn.pixabay.com/photo/2016/12/25/19/53/battery-1930820_1280.jpg",
+  "description": "Τελειωμένη μπαταρία που δε δίνει καθόλου ενέργεια",
+  "likes": 9,
+  "price": 4,
+  "description_en": "A dead battery which provides no power",
+  "name_en": "Dead Battery"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d4"
+  },
+  "name": "Χαλασμένο τηλέφωνο",
+  "image": "https://cdn.pixabay.com/photo/2016/03/13/09/31/cell-phone-1253408_1280.jpg",
+  "description": "Χαλασμένο τηλέφωνο που δεν ανοίγει",
+  "likes": 16,
+  "price": 30,
+  "description_en": "A broken phone which won't turn on",
+  "name_en": "Broken Phone"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d5"
+  },
+  "name": "Σπασμένη οθόνη",
+  "image": "https://cdn.pixabay.com/photo/2025/11/18/17/05/vintage-computer-head-9963929_1280.jpg",
+  "description": "Σπασμένη οθόνη που δε δείχνει τίποτα απολύτως",
+  "likes": 10,
+  "price": 18,
+  "description_en": "A cracked screen which does not display anything at all",
+  "name_en": "Cracked Screen"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d6"
+  },
+  "name": "Καμμένος φορτιστής",
+  "image": "https://cdn.pixabay.com/photo/2016/01/18/19/45/charger-1147254_1280.jpg",
+  "description": "Καμμένος φορτιστής που δε φορτίζει τίποτα",
+  "likes": 10,
+  "price": 20,
+  "description_en": "A burnt charger which charges nothing",
+  "name_en": "Burnt Charger"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d7"
+  },
+  "name": "Χαλασμένο ποντίκι",
+  "image": "https://cdn.pixabay.com/photo/2019/04/09/13/02/computer-4114422_1280.jpg",
+  "description": "Χαλασμένο ποντίκι με πλήκτρα που δεν πατιούνται",
+  "likes": 9,
+  "price": 6,
+  "description_en": "A broken mouse with buttons which don't click",
+  "name_en": "Broken Mouse"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d8"
+  },
+  "name": "Χαλασμένο πληκτρολόγιο",
+  "image": "https://cdn.pixabay.com/photo/2022/06/18/19/18/keyboard-7270529_1280.jpg",
+  "description": "Χαλασμένο πληκτρολόγιο με πλήκτρα που λείπουν",
+  "likes": 8,
+  "price": 5,
+  "description_en": "A broken keyboard with missing keys",
+  "name_en": "Broken Keyboard"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682d9"
+  },
+  "name": "Ψεύτικα ακουστικά",
+  "image": "https://cdn.pixabay.com/photo/2022/10/14/08/03/earbuds-7520738_1280.jpg",
+  "description": "Απομίμηση ακουστικών που δεν παράγουν ήχο",
+  "likes": 9,
+  "price": 25,
+  "description_en": "Ear buds immitation which produce no sound",
+  "name_en": "Fake Ear Buds"
+},
+{
+  "_id": {
+    "$oid": "69d9061ab451054a9c3682da"
+  },
+  "name": "Χαλασμένη λάμπα",
+  "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c",
+  "description": "Χαλασμένη λάμπα που δεν παράγει φως",
+  "likes": 6,
+  "price": 9,
+  "description_en": "A broken lamp which produces no light",
+  "name_en": "Broken Lamp"
+},
+{
+  "_id": {
+    "$oid": "69d90be3ef53136bc5b0925f"
+  },
+  "name": "Σπασμένα αυγά",
+  "image": "https://cdn.pixabay.com/photo/2022/02/09/14/37/egg-7003593_1280.jpg",
+  "description": "Αυγά κότας με σπασμένο τσόφλι",
+  "likes": 8,
+  "price": 1,
+  "description_en": "Chicken eggs with cracked shells",
+  "name_en": "Cracked Eggs"
+},
+{
+  "_id": {
+    "$oid": "69d91631ef53136bc5b09260"
+  },
+  "name": "Αόρατος σημειωτής",
+  "image": "https://cdn.pixabay.com/photo/2020/02/14/07/37/accessories-4847728_1280.jpg",
+  "description": "Σημειωτής που επισημαίνει κείμενο με 100% διαφανές χρώμα",
+  "likes": 12,
+  "price": 6,
+  "description_en": "A highlighter which highlights text with 100% transparent color",
+  "name_en": "Invisible highlighter"
+},
+{
+  "_id": {
+    "$oid": "69d916d3ef53136bc5b09261"
+  },
+  "name": "Άδειο μπουκάλι",
+  "image": "https://cdn.pixabay.com/photo/2020/12/29/09/43/bottle-5870037_1280.jpg",
+  "description": "Άδειο μπουκάλι που περιέχει μόνο σκόνη",
+  "likes": 12,
+  "price": 6,
+  "description_en": "An empty bottle which contains only dirt",
+  "name_en": "Empty bottle"
+},
+{
+  "_id": {
+    "$oid": "69d9177eef53136bc5b09262"
+  },
+  "name": "Μεταχειρισμένη τσίχλα",
+  "image": "https://cdn.pixabay.com/photo/2014/09/07/22/03/bubble-gum-438404_1280.jpg",
+  "description": "Μεταχειρισμένη και πατημένη τσιχλόφουσκα",
+  "likes": 22,
+  "price": 1,
+  "description_en": "Bubblegum chewed and stepped on",
+  "name_en": "Used gum"
+},
+{
+  "_id": {
+    "$oid": "69d91a12ef53136bc5b09263"
+  },
+  "name": "Ψεύτικα γυαλιά",
+  "image": "https://cdn.pixabay.com/photo/2018/09/24/00/06/book-3698816_1280.jpg",
+  "description": "Γυαλιά χωρίς φακούς",
+  "likes": 4,
+  "price": 7,
+  "description_en": "Glasses with no lenses",
+  "name_en": "Fake glasses"
+},
+{
+  "_id": {
+    "$oid": "69d91a8cef53136bc5b09264"
+  },
+  "name": "Άδειο κουτί",
+  "image": "https://cdn.pixabay.com/photo/2014/11/29/17/12/box-550405_1280.jpg",
+  "description": "Χάρτινο κουτί που δεν περιέχει τίποτα",
+  "likes": 9,
+  "price": 2,
+  "description_en": "A cardbox which contains nothing",
+  "name_en": "Empty box"
+},
+{
+  "_id": {
+    "$oid": "69d91aeaef53136bc5b09265"
+  },
+  "name": "Στραβωμένο κουτάλι",
+  "image": "https://cdn.pixabay.com/photo/2016/10/05/19/54/spoon-1717469_1280.jpg",
+  "description": "Στραβωμένο κουτάλι που δεν κάνει για φαΐ όπως συνήθως",
+  "likes": 7,
+  "price": 13,
+  "description_en": "A bent spoon which cannot be used for eating as usual",
+  "name_en": "Bent spoon"
+},
+{
+  "_id": {
+    "$oid": "69d91bc1ef53136bc5b09266"
+  },
+  "name": "Ψεύτικο ρολόι",
+  "image": "https://cdn.pixabay.com/photo/2017/03/20/15/13/wrist-watch-2159351_1280.jpg",
+  "description": "Ρολόι χειρός που δε δείχνει τη σωστή ώρα",
+  "likes": 11,
+  "price": 25,
+  "description_en": "A wrist watch which show the wrong time",
+  "name_en": "Fake watch"
+},
+{
+  "_id": {
+    "$oid": "69d91e12ef53136bc5b09267"
+  },
+  "name": "Επανακατασκευασμένες μπατονέτες",
+  "image": "https://cdn.pixabay.com/photo/2019/04/03/07/05/gxl-4099653_1280.jpg",
+  "description": "Μεταχειρισμένες μπατονέτες από δεύτερο χέρι με 100% βαμβάκι",
+  "likes": 5,
+  "price": 1,
+  "description_en": "Second hand, used cotton buds with 100% cotton",
+  "name_en": "Refurbished cotton buds"
+},
+{
+  "_id": {
+    "$oid": "69d91e71ef53136bc5b09268"
+  },
+  "name": "Πλαστικό μαχαίρι",
+  "image": "https://cdn.pixabay.com/photo/2013/07/12/19/34/dagger-155012_1280.png",
+  "description": "Πλαστικό μαχαίρι που δεν κόβει τίποτα",
+  "likes": 5,
+  "price": 3,
+  "description_en": "A plastic knife useless for cutting",
+  "name_en": "Plastic knife"
+},
+{
+  "_id": {
+    "$oid": "69d91f68ef53136bc5b09269"
+  },
+  "name": "Χρησιμοποιημένες σακούλες απορριμάτων",
+  "image": "https://cdn.pixabay.com/photo/2016/10/14/20/36/waste-1741127_1280.jpg",
+  "description": "Χρησιμοποιημένες σακούλες απορριμάτων με τρύπες",
+  "likes": 4,
+  "price": 1,
+  "description_en": "Second hand waste bags which contain holes",
+  "name_en": "Used waste bags"
+}]

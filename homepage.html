@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title data-key="Title">Shopi-Why</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<header>
+<div class="center-nav-vertical">
+    <h2 class="main-header-title" data-key="HeaderTitle">Το Άχρηστο Κατάστημα</h2>
+    
+    <div class="logo">
+        <center><img src="logo.png" alt="Shopi-Why Logo" class="logo-img"></center>
+    </div>
+</div>
+<div class="navbar">
+    <div class="nav-left">
+        <a href="company.html" class="nav-btn" data-key="Company">Company</a>
+    </div>
+    <div class="nav-center">
+        <a href="homepage.html" class="nav-btn active" data-key="Home">Home</a>&nbsp;&nbsp;&nbsp;
+        <a href="items.html" class="nav-btn" data-key="Items">Items</a>
+    </div>
+    <div class="nav-right">
+        <button onclick="setLang('gr')">
+             <img src="https://flagcdn.com/w40/gr.png">
+        </button>
+        <button onclick="setLang('en')">
+             <img src="https://flagcdn.com/w40/gb.png">
+        </button>
+    </div>
+</div>
+</header>
+<center>
+<h2 data-key="Popular">Most popular items</h2>
+</center>
+
+<div id="slideshow" class="slideshow"></div>
+<div class="loader" id="loader"></div>
+
+<footer>
+&nbsp;<br>
+<center data-key="Copyright">© 2026 Shopi-Why by E. Karvouni, K. Pilateris, F. Taramopoulou, C. Tokamani</center>
+</footer>
+
+<script src="translation.js"></script>
+<script src="homepage.js"></script>
+</body>
+</html>
